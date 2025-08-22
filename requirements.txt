@@ -1,0 +1,7 @@
+fastapi==0.115.11
+uvicorn==0.34.0
+python-dotenv==1.0.1
+openai==1.66.3
+PyMuPDF==1.25.4
+chromadb==0.6.3
+sentence-transformers==3.4.1

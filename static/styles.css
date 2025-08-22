@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    width: 95%;
+    max-width: 1400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.document-preview {
+    flex: 1; /* This allows the document preview to grow and shrink dynamically */
+    padding-right: 20px;
+    transition: width 0.3s ease;
+}
+
+iframe {
+    width: 100%;
+    height: 600px;
+    border: 2px solid #ddd;
+}
+
+.chat-container {
+    flex: 1; /* This allows the chat container to grow and shrink dynamically */
+    transition: width 0.3s ease;
+}
+
+.upload-btn {
+    display: block;
+    background: hsla(211, 100%, 20%, 0.898);
+    color: white;
+    padding: 10px;
+    margin: 10px auto;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.upload-btn:hover {
+    background: hsl(240, 100%, 20%);
+}
+
+.ask-btn:hover {
+    background: hsl(240, 100%, 20%);
+}
+
+#chat-box {
+    height: 450px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    max-width: 70%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: #007BFF;
+    color: white;
+    align-self: flex-end;
+    text-align: right;
+}
+
+.bot-message {
+    background-color: #F0F0F0;
+    color: black;
+    align-self: flex-start;
+    text-align: left;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#question-input {
+    flex: 1;
+    padding: 10px;
+}
+
+button {
+    background-color: hsla(211, 100%, 20%, 0.898);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.loader {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007BFF;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 1s linear infinite;
+    margin: 10px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Resizer Styling */
+.resizer {
+    cursor: ew-resize;
+    width: 5px;
+    background-color: #ddd;
+    height: 10%;
+
+    
+}
+
+.resizer:hover {
+    background-color: #999;
+    
+}
